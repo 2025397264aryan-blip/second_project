@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Travels Agency</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+        }
+        header{
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+            height: 60vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-shadow: 2px 2px 5px black;
+        }
+        nav{
+            background:#0a3d62;
+            padding:15px;
+            text-align:center;
+        }
+        nav a{
+            color:white;
+            margin:0 15px;
+            font-weight:bold;
+            text-decoration:none;
+        }
+        .container{
+            width:90%;
+            margin:auto;
+            padding: 30px 0;
+        }
+        h2{
+            text-align:center;
+            margin-bottom:25px;
+        }
+        .places{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap:20px;
+        }
+        .card{
+            background:white;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            overflow:hidden;
+            transition:0.3s;
+        }
+        .card:hover{
+            transform: scale(1.05);
+        }
+        .card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+        .card h3{
+            padding:15px;
+        }
+        .card p{
+            padding:0 15px 15px;
+        }
+        #contact{
+            background:#0a3d62;
+            color:white;
+            padding:30px;
+        }
+        footer{
+            text-align:center;
+            padding:15px;
+            background:#022c43;
+            color:white;
+        }
+        button{
+            background:#0a3d62;
+            padding:10px 15px;
+            border:none;
+            color:white;
+            border-radius:5px;
+            margin:15px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#places">Destinations</a>
+        <a href="#contact">Contact</a>
+    </nav><header>
+    <h1>Welcome to Dream Travels Agency</h1>
+</header>
+
+<section id="places" class="container">
+    <h2>Popular Travel Destinations</h2>
+    <div class="places">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Paris">
+            <h3>Paris, France</h3>
+            <p>The City of Lights, known for the Eiffel Tower and romantic vibes.</p>
+            <button onclick="book('Paris')">Book Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Maldives">
+            <h3>Maldives</h3>
+            <p>Crystal clear water, luxury resorts and peaceful beaches.</p>
+            <button onclick="book('Maldives')">Book Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba" alt="New York">
+            <h3>New York, USA</h3>
+            <p>The bustling city that never sleeps with skyscrapers everywhere.</p>
+            <button onclick="book('New York')">Book Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" alt="Tokyo">
+            <h3>Tokyo, Japan</h3>
+            <p>A mix of tradition and technology with amazing food and culture.</p>
+            <button onclick="book('Tokyo')">Book Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: dreamtravels@gmail.com</p>
+    <p>Phone: ‪+91 9876543210‬</p>
+</section>
+
+<footer>
+    <p>© 2025 Dream Travels Agency | Designed with ♥</p>
+</footer>
+
+<script>
+    function book(place){
+        alert("Thank you for choosing " + place + "! Our team will contact you soon.");
+    }
+</script>
+
+</body>
+</html>
